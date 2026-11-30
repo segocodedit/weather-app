@@ -1,4 +1,8 @@
 body {
+  /* background-image: url("weather.jpeg");
+  background-size: cover;       /* Scales the image to fill the container */
+  /* background-position: center;  /* Centers the image */
+  /* background-repeat: no-repeat; */
   background: linear-gradient(
     90deg in oklch,
     oklch(23.27% 0.1217 303.68) 0%,
@@ -139,4 +143,8 @@ main {
 .weather-unit {
   margin-top: 11px;
   font-size: 30px;
+}
+
+#description {
+  text-transform: capitalize;
 }
