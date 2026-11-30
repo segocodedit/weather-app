@@ -45,6 +45,15 @@ a {
   color: white;
   text-decoration: none;
   font-weight: bold;
+  transition:
+    transform 0.3s ease,
+    color 0.3s ease;
+  display: inline-block;
+}
+
+a:hover {
+  transform: scale(1.12);
+  color: #f57bb0;
 }
 
 .weather-app {
@@ -89,7 +98,6 @@ button[type="submit"] {
 
 button[type="submit"]:hover {
   transform: scale(1.2);
-  background-color: #c903f3;
 }
 
 footer {
@@ -135,14 +143,35 @@ main {
   margin-left: 5px;
 }
 
+.temperature {
+  display: flex;
+  align-items: center;
+}
+
 .weather-icon {
-  font-size: 45px;
-  margin-top: 15px;
+  display: flex;
+  align-items: center;
+  margin: 0;
+}
+
+.weather-icon img {
+  width: 100px;
+  height: 150px;
+  object-fit: contain;
+  margin-right: -6px;
+}
+
+.weather-temperature {
+  font-size: 70px;
+  font-weight: 400;
+  line-height: 1;
+  margin: 0;
 }
 
 .weather-unit {
-  margin-top: 11px;
-  font-size: 30px;
+  font-size: 40px;
+  align-self: flex-start;
+  margin-top: 41px;
 }
 
 #description {
